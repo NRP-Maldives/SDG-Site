@@ -23,13 +23,13 @@ config_form_library_src: https://open-sdg.org/open-sdg-config-form/2.4.1/bundle.
 cookie_consent_form:
   enabled: false
 country:
-  name: Australia
-  adjective: Australian
+  name: Maldives
+  adjective: Maldives
 create_goals:
   previous_next_links: false
   goals: []
 create_indicators:
-  previous_next_links: True
+  previous_next_links: true
 create_pages:
   - filename: ''
     folder: /goals
